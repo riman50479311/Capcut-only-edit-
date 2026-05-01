@@ -1,0 +1,15 @@
+[
+  {
+    "appName": "CapCut",
+    "packageName": "com.lemon.lvoverseas",
+    "versionCode": 18000000,
+    "updateUrl": "https://t.me/romanticboymizan1",
+    "title": "নতুন আপডেট এসেছে!",
+    "description": "আপনার অ্যাপের বর্তমান ভার্সনটি (17.4.0) পুরনো হয়ে গেছে। সব ভিআইপি ফিচার সচল রাখতে এবং ডিভাইস ব্লক সমস্যা এড়াতে এখনই আপডেট করুন।",
+    "isForce": true,
+    "isExpired": true,
+    "expiryDate": "2026-05-01",
+    "closeButtonText": "বন্ধ করুন",
+    "updateButtonText": "এখনই আপডেট করুন"
+  }
+]
